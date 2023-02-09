@@ -38,3 +38,22 @@ Si nous prenons le cas d'une base de donnée MySQL, celle-ci est stateful car el
 - Un conteneur est immuable
 
 Un conteneur ne doit pas stocker de données qui doivent être pérennes, car il les perdra (à moins que vous les ayez pérennisées). Mais si vous souhaitez en local mettre une base de données dans un conteneur Docker, vous devez créer un volume pour que celui-ci puisse stocker les données de façon pérenne.
+
+### Le système de fichiers Docker : Union File System
+
+Pour comprendre les volumes Docker, il est essentiel de savoir comment fonctionne le système de fichiers Docker.
+
+Une image Docker est constituée de plusieurs couches, chacune d’elles en lecture seule. Pour toute image lancée depuis un conteneur, Docker ajoute une nouvelle couche inscriptible au système. Dans Docker, ce service est connu sous le nom d’« Union File System ».
+
+Chaque fois qu’un fichier est modifié, Docker crée une copie de celui-ci à partir des couches en lecture seule, qu’il ajoute à la couche inscriptible supérieure. Le fichier original (en lecture seule) n’est donc pas modifié.
+
+En supprimant un conteneur, vous perdrez également sa couche inscriptible supérieure. Cela signifie que toute modification effectuée après le lancement du conteneur est alors supprimée.
+
+
+### Volumes
+
+Un volume de conteneur vous permet de conserver vos données, même en cas de suppression d’un conteneur Docker. Il s’agit également d’une solution pratique pour l’échange de données entre l’hôte et le conteneur.
+pratique pour
+- transférer des données vers un conteneur Docker
+- enregistrer des données depuis un conteneur Docker
+- partager des données entre vos conteneurs Docker.
