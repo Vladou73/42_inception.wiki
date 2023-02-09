@@ -19,16 +19,10 @@ Lors de l'exécution de cette commande, Docker Compose commence par vérifier si
 Nous appelons stack un ensemble de conteneurs Docker lancés via un seul et unique fichier Docker Compose.
 
 ## ARGUMENTS
-* `image` qui permet de spécifier l'image source pour le conteneur ;
-
-*     `build` qui permet de spécifier le Dockerfile source pour créer l'image du conteneur ;
-
-*     `volume` qui permet de spécifier les points de montage entre le système hôte et les conteneurs ;
-
-*     `restart` qui permet de définir le comportement du conteneur en cas d'arrêt du processus ;
-
-*     `environment` qui permet de définir les variables d’environnement ;
-
-*     `depends_on` qui permet de dire que le conteneur dépend d'un autre conteneur ;
-
-*     `ports` qui permet de définir les ports disponibles entre la machine host et le conteneur.
+- `image` qui permet de spécifier l'image source pour le conteneur
+- `build` qui permet de spécifier le Dockerfile source pour créer l'image du conteneur
+- `volume` qui permet de spécifier les points de montage entre le système hôte et les conteneurs
+- `restart` qui permet de définir le comportement du conteneur en cas d'arrêt du processus
+- `environment` qui permet de définir les variables d’environnement
+- `depends_on` qui permet de dire que le conteneur dépend d'un autre conteneur
+- `ports` qui permet de définir les ports disponibles entre la machine host et le conteneur
