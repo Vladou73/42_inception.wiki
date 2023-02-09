@@ -67,3 +67,17 @@ Un volume de conteneur est hébergé par l’ordinateur hôte, en dehors du vér
 les volumes doivent être indépendants d'une structure de dossier de la machine hôte. ils sont managés directement par Docker. 
 
 ATTENTION on veut utiliser des volumes et pas des bind mounts
+
+### Docker Network
+
+Networking is about communication among processes, and Docker’s networking is no different. Docker networking is primarily used to establish communication between Docker containers and the outside world via the host machine where the Docker daemon is running.
+
+Docker supports different types of networks, each fit for certain use cases. We’ll be exploring the network drivers supported by Docker in general, along with some coding examples.
+
+What Are Docker Network Drivers?
+
+Docker handles communication between containers by creating a default bridge network, so you often don’t have to deal with networking and can instead focus on creating and running containers. This default bridge network works in most cases, but it’s not the only option you have.
+
+Docker allows you to create three different types of network drivers out-of-the-box: bridge, host, and none. However, they may not fit every use case, so we’ll also explore user-defined networks such as overlay and macvlan
+
+Les explications ont l'air claires ici : https://earthly.dev/blog/docker-networking/
