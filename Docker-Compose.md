@@ -8,7 +8,7 @@ run `docker-compose config` : check la syntaxe du fichier
 
 ## CLI
 - `docker-compose up` : Lancer la création de l'ensemble des conteneurs presents dans le fichier docker compose
-Lors de l'exécution de cette commande, Docker Compose commence par vérifier si nous disposons bien en local des images nécessaires au lancement des stacks. Dans le cas contraire, il les télécharge depuis une registry, ou les build via un docker build.
+Lors de l'exécution de cette commande, Docker Compose commence par vérifier si nous disposons bien en local des images nécessaires au lancement des stacks. Dans le cas contraire, il les télécharge depuis une registry, ou les build via un `docker build`. Puis celui-ci lance les deux conteneurs sur votre système 
 
 - `docker-compose ps` : voir l'état des conteneurs
 - `docker-compose logs -f --tail 5` : voir l'ensemble des logs sur les différents conteneurs de façon continue, tout en limitant l'affichage aux 5 premières lignes.
