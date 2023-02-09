@@ -62,3 +62,7 @@ Les volumes Docker n’appartiennent pas à l’« Union File System » (avec so
 
 
 Un volume de conteneur est hébergé par l’ordinateur hôte, en dehors du véritable conteneur. Pour le conteneur, le volume joue le même rôle qu’un dossier ; vous pouvez donc y stocker ou en extraire des données. Ce service est assuré à l’aide d’un « point de montage » sur l’un des répertoires de l’hôte.
+
+les volumes doivent être indépendants d'une structure de dossier de la machine hôte. ils sont managés directement par Docker. 
+
+ATTENTION on veut utiliser des volumes et pas des bind mounts
