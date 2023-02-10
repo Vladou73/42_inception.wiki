@@ -5,9 +5,7 @@ the `-t` flag tags your image. Think of this simply as a human-readable name for
 
 - `docker run -dp 3000:3000 -it container_name` : Start your container and specify the name of the image you just created.
 Use the `-d` flag to run the new container in “detached” mode (in the background).
-
 Use the `-p` flag to create a mapping between the host’s port 3000 to the container’s port 3000. Without the port mapping, you wouldn’t be able to access the application.
-
 `-it` avant le nom du container, vous accéderez directement au terminal de votre container à son lancement.
 - `docker stop <the-container-id>` : stops a running container.
 - `docker rm <the-container-id>` : remove a container once it is stopped. `docker rm -f <container-id>` : stops and removes a container
