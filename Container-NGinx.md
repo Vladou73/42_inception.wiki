@@ -25,4 +25,15 @@ TLS evolved from a previous encryption protocol called Secure Sockets Layer (SSL
 
 HTTPS is an implementation of TLS encryption on top of the HTTP protocol. Any website that uses HTTPS is therefore employing TLS encryption.
 
+### openssl-req
+The req command primarily creates and processes certificate requests in PKCS#10 format. It can additionally create self signed certificates for use as root CAs for example.
+
+By default certificate is valid for 30 days
+    
+-`-nodes` : if this option is specified then if a private key is created it will not be encrypted.
+- `-out et -keyout` : indique où l’on souhaite stocker le certificat et la clef de notre SSL 
+- `-x509` : this option outputs a self signed certificate instead of a certificate request. This is typically used to generate a test certificate or a self signed root CA.
+
+
+- example : `openssl req -x509 -nodes -days 365 -subj "/C=CA/ST=QC/O=Company, Inc./CN=mydomain.com" -addext "subjectAltName=DNS:mydomain.com" -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt;`
 
