@@ -1,3 +1,16 @@
+## NGINX
+
+[Nginx](https://www.nginx.com/), prononcé comme « engine-ex », est un serveur web open-source qui, depuis son succès initial en tant que serveur web, est maintenant aussi utilisé comme [reverse proxy](https://kinsta.com/fr/blog/proxy-inverse/), cache HTTP, et load balancer.
+
+Nginx est conçu pour offrir une faible utilisation de la mémoire et une grande simultanéité. Plutôt que de créer de nouveaux processus pour chaque requête Web, Nginx utilise une approche asynchrone et événementielle où les requêtes sont traitées dans un seul thread.
+
+## Alpine or Debian
+Alpine Linux est une distribution Linux légère, orientée sécurité, elle contient le moins de fichiers et outils possibles afin de laisser la possibilité au développeur de les installer par lui même si besoin.
+
+Debian est le système d'exploitation universel. Les systèmes Debian utilisent actuellement le noyau Linux ou le noyau [FreeBSD](https://www.freebsd.org/fr/).
+
+
+
 ## Transport Layer Security (TLS)
 is a widely adopted security protocol designed to facilitate privacy and data security for communications over the Internet. The most recent version is TLS 1.3 released in 2018.
 
