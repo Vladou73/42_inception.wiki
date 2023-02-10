@@ -12,3 +12,4 @@
 ### NGinX and TLS configuration
 
 - https://codingwithmanny.medium.com/configure-self-signed-ssl-for-nginx-docker-from-a-scratch-7c2bcd5478c6
+- NginX config file : http://nginx.org/en/docs/beginners_guide.html#conf_structure
