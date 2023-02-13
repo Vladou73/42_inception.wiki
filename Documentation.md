@@ -21,4 +21,5 @@ https://tuto.grademe.fr/inception/#mariadb
 
 ## MariaDB
 - https://mariadb.org/
+- https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-debian-10
 - https://www.malekal.com/installer-mysql-mariadb-sur-debian-10/
