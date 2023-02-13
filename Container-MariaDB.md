@@ -4,3 +4,6 @@
 Est-ce qu'on a besoin de run ce script ?
 - https://mariadb.com/kb/en/mysql_secure_installation/
 - https://opensharing.fr/commandes-linux-mysql_secure_installation
+
+### configuration file
+- https://mariadb.com/kb/en/configuring-mariadb-with-option-files/
