@@ -17,5 +17,9 @@ If [bind-address](https://mariadb.com/kb/en/server-system-variables/#bind_addres
 
 
 ## Bash script to execute
+- mariadb-client exists. It allows scripts
 - mariaDB CLI : https://mariadb.com/kb/en/mysql-command-line-client/
 mysql (from [MariaDB 10.4.6](https://mariadb.com/kb/en/mariadb-1046-release-notes/), [also called mariadb](https://mariadb.com/kb/en/mariadb-command-line-client/)) is a simple SQL shell
+
+### USER CREATION
+- https://serverfault.com/questions/149319/mysql-command-appends-localhost-to-username
