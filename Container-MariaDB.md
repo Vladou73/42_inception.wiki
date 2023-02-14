@@ -17,8 +17,11 @@ If [bind-address](https://mariadb.com/kb/en/server-system-variables/#bind_addres
 
 
 ## Bash script to execute
-- mariadb-client exists. It allows scripts
+- mariadb-client exists. It allows scripts. Est-ce qu'on en a besoin ? https://mariadb.com/docs/skysql/connect/clients/mariadb-client/
+
 - mariaDB CLI : https://mariadb.com/kb/en/mysql-command-line-client/
+
+
 mysql (from [MariaDB 10.4.6](https://mariadb.com/kb/en/mariadb-1046-release-notes/), [also called mariadb](https://mariadb.com/kb/en/mariadb-command-line-client/)) is a simple SQL shell
 
 ### USER CREATION
