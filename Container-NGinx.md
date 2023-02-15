@@ -9,6 +9,22 @@ Alpine Linux est une distribution Linux légère, orientée sécurité, elle con
 
 Debian est le système d'exploitation universel. Les systèmes Debian utilisent actuellement le noyau Linux ou le noyau [FreeBSD](https://www.freebsd.org/fr/).
 
+## Dockerfile
+
+
+Exemples de Dockerfile pour images nginx et options possibles : https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
+
+- https://forums.docker.com/t/how-to-start-nginx-on-docker-container-through-the-dockerfile-and-without-systemctl/81068/2
+
+### CMD / ENTRYPOINT
+
+- comment lancer nginx : https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
+
+
+## Afficher la page d'accueil de NGinX
+
+- “Unable to connect” : Run container : il faut mapper les ports (avec le flag -p)
+
 
 
 ## Transport Layer Security (TLS)
@@ -40,9 +56,4 @@ By default certificate is valid for 30 days
 
 
 - example : `openssl req -x509 -nodes -days 365 -subj "/C=CA/ST=QC/O=Company, Inc./CN=mydomain.com" -addext "subjectAltName=DNS:mydomain.com" -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt;`
-
-
-### Afficher la page d'accueil de NGinX
-
-- “Unable to connect” : Run container : il faut mapper les ports (avec le flag -p)
 
