@@ -15,6 +15,13 @@ Ainsi, en vous rendant sur l'adresse  http://127.0.0.1:8080 on accès à l'appli
 - `docker rm <the-container-id>` : remove a container once it is stopped. `docker rm -f <container-id>` : stops and removes a container
 - `docker exec <container-id> <command to execute>` : access a container's terminal
 
+### Différences entre docker start, run, create
+
+- `create` : creates a fresh new container from a docker image. However, it doesn’t run it immediately.
+- `start` : will start any stopped container (with `stop`). If you used docker create command to create a container, you can start it with this command.
+- `run` : is a combination of create and start as it creates a new container and starts it immediately. In fact, the [docker run command](https://linuxhandbook.com/run-docker-container/) can even pull an image from Docker Hub if it doesn’t find the mentioned image on your system.
+
+
 
 ### Networks
 - `docker network ls` : check available networks
