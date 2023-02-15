@@ -8,7 +8,7 @@ a Makefile is required at the root of your directory.
 docker-compose.yml).
 
 ## Generic Docker rules
-- the containers must be built either from the penultimate stable version of Alpine or Debian. The choice is yours.
+- the containers must be built either from the penultimate (avant dernière) stable version of Alpine or Debian. The choice is yours.
 - Each Docker image must have the same name as its corresponding service. you have to build yourself the Docker images of your project.
 - Each service has to run in a dedicated container.
 - you also have to write your own Dockerfiles, one per service. The Dockerfiles must be called in your docker-compose.yml by your Makefile.
