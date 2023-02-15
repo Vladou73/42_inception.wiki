@@ -19,7 +19,7 @@ Exemples de Dockerfile pour images nginx et options possibles : https://docs.ngi
 ### CMD / ENTRYPOINT
 
 - comment lancer nginx : https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
-
+- pourquoi utiliser daemon off : https://stackoverflow.com/questions/25970711/what-is-the-difference-between-nginx-daemon-on-off-option
 
 ## Afficher la page d'accueil de NGinX
 
