@@ -15,9 +15,11 @@ https://tuto.grademe.fr/inception/#mariadb
 
 ### NGinX and TLS configuration
 
+- some examples of options of docker nginx image : https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
 - https://codingwithmanny.medium.com/configure-self-signed-ssl-for-nginx-docker-from-a-scratch-7c2bcd5478c6
 - NginX config file : http://nginx.org/en/docs/beginners_guide.html#conf_structure
 - http://nginx.org/en/docs/http/configuring_https_servers.html
+
 
 ## MariaDB
 - https://mariadb.org/
