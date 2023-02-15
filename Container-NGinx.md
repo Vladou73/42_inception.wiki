@@ -41,3 +41,8 @@ By default certificate is valid for 30 days
 
 - example : `openssl req -x509 -nodes -days 365 -subj "/C=CA/ST=QC/O=Company, Inc./CN=mydomain.com" -addext "subjectAltName=DNS:mydomain.com" -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt;`
 
+
+### Afficher la page d'accueil de NGinX
+
+- “Unable to connect” : Run container : il faut mapper les ports (avec le flag -p)
+
