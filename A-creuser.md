@@ -6,3 +6,9 @@
 
 ### redirections http / https et ssl
 - https://phil.writesthisblog.com/redirection-http-https/
+
+### :latest tag
+concernant l'interdiction du tag latest. il suffit de rajouter un tag sur la ligne image dans docker-compose.yml
+image:my_nginx:v01
+
+ quand il build les images il rajoute un tag latest si on ne lui a pas spécifié 
