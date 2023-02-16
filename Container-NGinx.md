@@ -11,20 +11,24 @@ Debian est le système d'exploitation universel. Les systèmes Debian utilisent 
 
 ## Dockerfile
 
-
 Exemples de Dockerfile pour images nginx et options possibles : https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
 
-- https://forums.docker.com/t/how-to-start-nginx-on-docker-container-through-the-dockerfile-and-without-systemctl/81068/2
 
-### CMD / ENTRYPOINT
+### Start NginX : CMD / ENTRYPOINT
 - difference between `CMD` and `ENTRYPOINT` : https://stackoverflow.com/questions/21553353/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile
 The ENTRYPOINT specifies a command that will always be executed when the container starts. The CMD specifies arguments that will be fed to the ENTRYPOINT. If you want to make an image dedicated to a specific command you will use ENTRYPOINT ["/path/dedicated_command"]
 
 Otherwise, if you want to make an image for general purpose, you can leave ENTRYPOINT unspecified and use CMD ["/path/dedicated_command"] as you will be able to override the setting by supplying arguments to docker run.
 
-- comment lancer nginx : https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
+- `nginx` command vs `systemctl` : https://stackoverflow.com/questions/54017277/whats-the-difference-between-starting-nginx-with-command-nginx-service-star
 
-#### `["nginx", "-g", "daemon off;"]`
+Running the command nginx will start the application and wait for your user action to stop it.
+
+The systemctl or service commands are nearly the same thing and running service nginx start or systemctl start nginx will start a service in the background running the Nginx daemon.
+
+- `["nginx", "-g", "daemon off;"]`
+- comment lancer nginx avec docker : https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
+
 - pourquoi utiliser daemon off : https://stackoverflow.com/questions/25970711/what-is-the-difference-between-nginx-daemon-on-off-option
 
 For Docker containers (or for debugging), the daemon off; directive tells Nginx to stay in the foreground. For containers this is useful as best practice is for one container = one process. One server (container) has only one service.
