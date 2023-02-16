@@ -17,14 +17,17 @@ Exemples de Dockerfile pour images nginx et options possibles : https://docs.ngi
 - https://forums.docker.com/t/how-to-start-nginx-on-docker-container-through-the-dockerfile-and-without-systemctl/81068/2
 
 ### CMD / ENTRYPOINT
-`CMD ["nginx", "-g", "daemon off;"]`
+- difference between `CMD` and `ENTRYPOINT` : https://stackoverflow.com/questions/21553353/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile
+The ENTRYPOINT specifies a command that will always be executed when the container starts. The CMD specifies arguments that will be fed to the ENTRYPOINT. If you want to make an image dedicated to a specific command you will use ENTRYPOINT ["/path/dedicated_command"]
+
+Otherwise, if you want to make an image for general purpose, you can leave ENTRYPOINT unspecified and use CMD ["/path/dedicated_command"] as you will be able to override the setting by supplying arguments to docker run.
+
 - comment lancer nginx : https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
+
+#### `["nginx", "-g", "daemon off;"]`
 - pourquoi utiliser daemon off : https://stackoverflow.com/questions/25970711/what-is-the-difference-between-nginx-daemon-on-off-option
 
-
 For Docker containers (or for debugging), the daemon off; directive tells Nginx to stay in the foreground. For containers this is useful as best practice is for one container = one process. One server (container) has only one service.
-
-
 
 - `-g` sets a global configuration option
 ## Afficher la page d'accueil de NGinX
