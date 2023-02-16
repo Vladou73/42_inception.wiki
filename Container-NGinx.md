@@ -34,9 +34,17 @@ The systemctl or service commands are nearly the same thing and running service 
 For Docker containers (or for debugging), the daemon off; directive tells Nginx to stay in the foreground. For containers this is useful as best practice is for one container = one process. One server (container) has only one service.
 
 - `-g` sets a global configuration option
-## Afficher la page d'accueil de NGinX
 
-- “Unable to connect” : Run container : il faut mapper les ports (avec le flag -p)
+## Ports
+### Change the actual port that nginx is starting up on.
+https://stackoverflow.com/questions/47364019/how-to-change-the-port-of-nginx-when-using-with-docker
+
+- in `nginx.conf` file, add a listen line : `server { listen 443;}`
+By default, Nginx image (et donc aussi nginx qu'on télécharge dans notre image ?) écoute/démarre sur le port 80.
+If you want to change the port nginx starts up on inside the container, you have to modify the /etc/nginx/nginx.conf file inside the container. If you don't do it, you cannot map to port 443 inside the container because there is no process that listen to this port.
+- Ensuite on expose également le même port avec `EXPOSE` dans le Dockerfile
+
+
 
 
 
