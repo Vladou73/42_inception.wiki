@@ -83,12 +83,3 @@ By default certificate is valid for 30 days
 You encounter this error because every time a clien tries to access your site via HTTP, the request is redirected to HTTPS. It’s because the nginx expects SSL to be used in the transaction yet the original reques t(received via port 80) was plain HTTP, it complains with the error.
 
 On the other hand, if a client uses https://example.com, they will not encounter the above error. In addition, if you have other websites configured not to use SSL, nginx will try to use HTTPS by default for them resulting to the above error.
-
-To fix this error, comment out the line below in your configuration or set it to off.
-
-```
-#ssl on 
-OR
-ssl off
-```
-This way, you can enable nginx to handle both HTTP and HTTPS requests for multiple server blocks.
