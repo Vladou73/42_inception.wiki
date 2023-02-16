@@ -1,0 +1,1 @@
+See https://serverfault.com/questions/596994/how-can-i-debug-a-docker-container-initialization
