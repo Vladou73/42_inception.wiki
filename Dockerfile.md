@@ -6,6 +6,14 @@ est un outil en ligne de commande pour gérer les paquets. Il fournit des comman
 
 - `apt clean` : Clears out the local repository of retrieved package files. It removes everything but the lock file from /var/cache/apt/archives/ and /var/cache/apt/archives/partial/. 
 
+### CMD vs ENTRYPOINT
+- difference between `CMD` and `ENTRYPOINT` : https://stackoverflow.com/questions/21553353/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile
+The ENTRYPOINT specifies a command that will always be executed when the container starts. The CMD specifies arguments that will be fed to the ENTRYPOINT. If you want to make an image dedicated to a specific command you will use ENTRYPOINT ["/path/dedicated_command"]
+
+Otherwise, if you want to make an image for general purpose, you can leave ENTRYPOINT unspecified and use CMD ["/path/dedicated_command"] as you will be able to override the setting by supplying arguments to docker run.
+
+
+
 ### Docker errors
 `COPY failed: forbidden path outside the build context:` 
 - Dockerfile: Will only see files under its own relative path
