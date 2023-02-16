@@ -64,7 +64,7 @@ HTTPS is an implementation of TLS encryption on top of the HTTP protocol. Any we
 The server certificate is a public entity. It is sent to every client that connects to the server. The private key is a secure entity and should be stored in a file with restricted access, however, it must be readable by nginx’s master process. The private key may alternately be stored in the same file as the certificate: 
 
 
-### openssl-req
+### openssl-req (in Dockerfile)
 The req command primarily creates and processes certificate requests in PKCS#10 format. It can additionally create self signed certificates for use as root CAs for example.
 
 By default certificate is valid for 30 days
@@ -76,3 +76,19 @@ By default certificate is valid for 30 days
 
 - example : `openssl req -x509 -nodes -days 365 -subj "/C=CA/ST=QC/O=Company, Inc./CN=mydomain.com" -addext "subjectAltName=DNS:mydomain.com" -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt;`
 
+### Fix “The plain HTTP request was sent to HTTPS port” Error in Nginx
+
+- https://www.tecmint.com/fix-400-bad-request-in-nginx/
+
+You encounter this error because every time a clien tries to access your site via HTTP, the request is redirected to HTTPS. It’s because the nginx expects SSL to be used in the transaction yet the original reques t(received via port 80) was plain HTTP, it complains with the error.
+
+On the other hand, if a client uses https://example.com, they will not encounter the above error. In addition, if you have other websites configured not to use SSL, nginx will try to use HTTPS by default for them resulting to the above error.
+
+To fix this error, comment out the line below in your configuration or set it to off.
+
+```
+#ssl on 
+OR
+ssl off
+```
+This way, you can enable nginx to handle both HTTP and HTTPS requests for multiple server blocks.
