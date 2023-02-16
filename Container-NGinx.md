@@ -17,10 +17,16 @@ Exemples de Dockerfile pour images nginx et options possibles : https://docs.ngi
 - https://forums.docker.com/t/how-to-start-nginx-on-docker-container-through-the-dockerfile-and-without-systemctl/81068/2
 
 ### CMD / ENTRYPOINT
-
+`CMD ["nginx", "-g", "daemon off;"]`
 - comment lancer nginx : https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
 - pourquoi utiliser daemon off : https://stackoverflow.com/questions/25970711/what-is-the-difference-between-nginx-daemon-on-off-option
 
+
+For Docker containers (or for debugging), the daemon off; directive tells Nginx to stay in the foreground. For containers this is useful as best practice is for one container = one process. One server (container) has only one service.
+
+
+
+- `-g` sets a global configuration option
 ## Afficher la page d'accueil de NGinX
 
 - “Unable to connect” : Run container : il faut mapper les ports (avec le flag -p)
