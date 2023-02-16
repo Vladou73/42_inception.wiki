@@ -14,11 +14,7 @@ Debian est le système d'exploitation universel. Les systèmes Debian utilisent 
 Exemples de Dockerfile pour images nginx et options possibles : https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/
 
 
-### Start NginX : CMD / ENTRYPOINT
-- difference between `CMD` and `ENTRYPOINT` : https://stackoverflow.com/questions/21553353/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile
-The ENTRYPOINT specifies a command that will always be executed when the container starts. The CMD specifies arguments that will be fed to the ENTRYPOINT. If you want to make an image dedicated to a specific command you will use ENTRYPOINT ["/path/dedicated_command"]
-
-Otherwise, if you want to make an image for general purpose, you can leave ENTRYPOINT unspecified and use CMD ["/path/dedicated_command"] as you will be able to override the setting by supplying arguments to docker run.
+### Start NginX : CMD or ENTRYPOINT
 
 - `nginx` command vs `systemctl` : https://stackoverflow.com/questions/54017277/whats-the-difference-between-starting-nginx-with-command-nginx-service-star
 
