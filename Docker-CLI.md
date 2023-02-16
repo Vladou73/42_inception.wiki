@@ -1,7 +1,14 @@
-- `docker ps` : infos sur les containers actuellement en run
+### images
 - `docker build -t container_name ./path/to/Dockerfile` : The docker build command uses the Dockerfile to build a new container image. Also use this command to update your image after files changes 
 the `-t` flag tags your image. Think of this simply as a human-readable name for the final image.
 - `docker image ls` : Connaitre les images actuelles (après un build réussi) 
+
+- `docker image rm [OPTIONS] IMAGE [IMAGE...]` : Remove one or more images
+- `docker image prune [OPTIONS]` : Remove unused images
+
+### 
+
+- `docker ps` : infos sur les containers actuellement en run
 
 - `docker run -dp 8080:80 -it container_name` : Start your container and specify the name of the image you just created.
 Use the `-d` flag to run the new container in “detached” mode (in the background).
