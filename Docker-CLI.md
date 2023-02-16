@@ -6,7 +6,7 @@ the `-t` flag tags your image. Think of this simply as a human-readable name for
 - `docker image rm [OPTIONS] IMAGE [IMAGE...]` : Remove one or more images
 - `docker image prune [OPTIONS]` : Remove unused images
 
-### 
+### docker containers
 
 - `docker ps` : infos sur les containers actuellement en run
 
