@@ -3,3 +3,6 @@
 - Read about how daemons work and whether it’s a good idea to use them or not.
 - Read about PID 1 and the best practices for writing Dockerfiles.
 - Comprendre ce qu'est docker-network
+
+### redirections http / https et ssl
+- https://phil.writesthisblog.com/redirection-http-https/
