@@ -20,7 +20,9 @@ Ainsi, en vous rendant sur l'adresse  http://127.0.0.1:8080 on accès à l'appli
 
 - `docker stop <the-container-id>` : stops a running container.
 - `docker rm <the-container-id>` : remove a container once it is stopped. `docker rm -f <container-id>` : stops and removes a container
-- `docker exec <container-id> <command to execute>` : access a container's terminal
+- `docker exec <container-id> <command to execute>` : access a container's terminal . `docker exec -it <mycontainer> bash` : ouvre un bash dans le container
+
+
 
 ### Différences entre docker start, run, create
 
