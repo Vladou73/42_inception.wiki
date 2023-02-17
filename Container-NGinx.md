@@ -34,6 +34,12 @@ For Docker containers (or for debugging), the daemon off; directive tells Nginx 
 - `-g` sets a global configuration option
 
 ## Ports
+Un port est un numéro de communication utilisé par les ordinateurs pour échanger des données sur un réseau. Chaque type de données utilise un port spécifique, afin de permettre aux ordinateurs de savoir comment traiter les données reçues.
+
+### Ports 80 et 443
+Les ports TCP 80 et 443 sont les ports standard pour Internet pour les protocoles HTTP et HTTPS (Hypertext Transfer Protocol Secure)
+Le port 443 est un numéro de port logiciel utilisé pour le transport de données sécurisées sur Internet. Il est principalement utilisé pour la communication sécurisée via le protocole HTTPS (Hypertext Transfer Protocol Secure), qui permet de protéger les communications entre un ordinateur et un serveur à l'aide de technologies de chiffrement comme SSL (Secure Sockets Layer) ou TLS (Transport Layer Security).
+
 ### Change the actual port that nginx is starting up on.
 https://stackoverflow.com/questions/47364019/how-to-change-the-port-of-nginx-when-using-with-docker
 
