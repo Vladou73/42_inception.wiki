@@ -76,10 +76,18 @@ By default certificate is valid for 30 days
 
 - example : `openssl req -x509 -nodes -days 365 -subj "/C=CA/ST=QC/O=Company, Inc./CN=mydomain.com" -addext "subjectAltName=DNS:mydomain.com" -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt;`
 
-### Fix “The plain HTTP request was sent to HTTPS port” Error in Nginx
+### Fix https / ssl errors
+
+- https://www.digitalocean.com/community/tutorials/nginx-ssl-certificate-https-redirect-errors
+
+- “The plain HTTP request was sent to HTTPS port” Error in Nginx
 
 - https://www.tecmint.com/fix-400-bad-request-in-nginx/
 
 You encounter this error because every time a clien tries to access your site via HTTP, the request is redirected to HTTPS. It’s because the nginx expects SSL to be used in the transaction yet the original reques t(received via port 80) was plain HTTP, it complains with the error.
 
 On the other hand, if a client uses https://example.com, they will not encounter the above error. In addition, if you have other websites configured not to use SSL, nginx will try to use HTTPS by default for them resulting to the above error.
+
+### Look for errors
+
+Inspecting Your Nginx Error Log : dans le container, `cat /var/log/nginx/error.log` et `cat /var/log/nginx/access.log`
