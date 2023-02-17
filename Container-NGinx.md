@@ -84,13 +84,13 @@ By default certificate is valid for 30 days
 
 ### Fix https / ssl errors
 
-- https://www.digitalocean.com/community/tutorials/nginx-ssl-certificate-https-redirect-errors
+https://www.digitalocean.com/community/tutorials/nginx-ssl-certificate-https-redirect-errors
 
-- “The plain HTTP request was sent to HTTPS port” Error in Nginx
-
-- https://www.tecmint.com/fix-400-bad-request-in-nginx/
-
+- “The plain HTTP request was sent to HTTPS port” Error in Nginx : https://www.tecmint.com/fix-400-bad-request-in-nginx/
 - A self-signed certificate is not trusted by browsers. You have to provide a real certificate which is signed by a Certificate Authority, example with letsEncrypt
+
+For example, if you’re using a [self-signed SSL certificate](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-22-04), this is not verified by a Certificate Authority (CA) such as with Let’s Encrypt. As a result, when you navigate to your browser at https://example.com, a message prompt will likely appear as a warning to visitors that this site is unsafe:
+In this scenario, there is an error that reads Your connection is not private and has a specific error stating NET::ERR_CERT_AUTHORITY_INVALID. It is possible to surpass this despite the certificate not being secure if you press on the Advanced option:
 
 ### Look for errors
 
