@@ -90,9 +90,7 @@ By default certificate is valid for 30 days
 
 - https://www.tecmint.com/fix-400-bad-request-in-nginx/
 
-You encounter this error because every time a clien tries to access your site via HTTP, the request is redirected to HTTPS. It’s because the nginx expects SSL to be used in the transaction yet the original reques t(received via port 80) was plain HTTP, it complains with the error.
-
-On the other hand, if a client uses https://example.com, they will not encounter the above error. In addition, if you have other websites configured not to use SSL, nginx will try to use HTTPS by default for them resulting to the above error.
+- A self-signed certificate is not trusted by browsers. You have to provide a real certificate which is signed by a Certificate Authority, example with letsEncrypt
 
 ### Look for errors
 
