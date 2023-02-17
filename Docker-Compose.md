@@ -1,5 +1,7 @@
 Docker Compose va vous permettre d'orchestrer vos conteneurs, et ainsi de simplifier vos déploiements sur de multiples environnements. Docker Compose est un outil écrit en Python qui permet de décrire, dans un fichier YAML, plusieurs conteneurs comme un ensemble de services. 
 
+- https://docs.docker.com/compose/
+
 ## Ecrire un fichier docker-compose
 instructions a mettre dans un fichier `docker-compose.yml`
 
