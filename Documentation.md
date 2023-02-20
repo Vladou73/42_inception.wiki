@@ -4,7 +4,7 @@ https://tuto.grademe.fr/inception/#mariadb
 
 ## Docker
 - cours openclassrooms : https://openclassrooms.com/fr/courses/2035766-optimisez-votre-deploiement-en-creant-des-conteneurs-avec-docker
-
+- comprendre Docker et une configuration docker avec plusieurs containers Linux Apache Mysql/Mariadb Php (LAMP) : https://www.alsacreations.com/tuto/lire/1836-Docker--decouverte-et-environnement-LAMP-pour-WordPress.html
 ### Volumes
 
 - gestion des volumes, commandes : https://www.ionos.fr/digitalguide/serveur/know-how/volumes-de-conteneurs-docker/
