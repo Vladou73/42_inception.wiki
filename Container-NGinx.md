@@ -70,6 +70,8 @@ HTTPS is an implementation of TLS encryption on top of the HTTP protocol. Any we
 The server certificate is a public entity. It is sent to every client that connects to the server. The private key is a secure entity and should be stored in a file with restricted access, however, it must be readable by nginx’s master process. The private key may alternately be stored in the same file as the certificate: 
 
 
+- explanations on TLS handshake : https://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_handshake
+- Documentation et tuto qui a l'air complète sur le sujet : https://angristan.fr/configurer-https-nginx/
 ### openssl-req (in Dockerfile)
 The req command primarily creates and processes certificate requests in PKCS#10 format. It can additionally create self signed certificates for use as root CAs for example.
 
