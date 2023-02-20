@@ -28,3 +28,6 @@ Nous appelons stack un ensemble de conteneurs Docker lancés via un seul et uniq
 - `environment` qui permet de définir les variables d’environnement
 - `depends_on` qui permet de dire que le conteneur dépend d'un autre conteneur
 - `ports` qui permet de définir les ports disponibles entre la machine host et le conteneur
+
+## ENV VARIABLES
+https://docs.docker.com/compose/environment-variables/set-environment-variables/
