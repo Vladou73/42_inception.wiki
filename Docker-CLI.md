@@ -18,8 +18,6 @@ Ainsi, en vous rendant sur l'adresse  http://127.0.0.1:8080 on accès à l'appli
 
 `-it` avant le nom du container, vous accéderez directement au terminal de votre container à son lancement.
 
-- `docker stop <the-container-id>` : stops a running container.
-- `docker rm <the-container-id>` : remove a container once it is stopped. `docker rm -f <container-id>` : stops and removes a container
 - `docker exec <container-id> <command to execute>` : access a container's terminal . `docker exec -it <mycontainer> bash` : ouvre un bash dans le container
 
 
@@ -30,7 +28,12 @@ Ainsi, en vous rendant sur l'adresse  http://127.0.0.1:8080 on accès à l'appli
 - `start` : will start any stopped container (with `stop`). If you used docker create command to create a container, you can start it with this command.
 - `run` : is a combination of create and start as it creates a new container and starts it immediately. In fact, the [docker run command](https://linuxhandbook.com/run-docker-container/) can even pull an image from Docker Hub if it doesn’t find the mentioned image on your system.
 
-
+### Stop and remove containers, volumes, images
+- `docker stop <the-container-id>` : stops a running container.
+- `docker rm <the-container-id>` : remove a container once it is stopped. `docker rm -f <container-id>` : stops and removes a container
+- `docker image prune` : remove docker images
+- `docker system prune` : cleans up any resources — images, containers, volumes, and networks — that are dangling (not tagged or associated with a container)
+- `docker system prune -a` : remove any stopped containers and all unused images (not just dangling images)
 
 ### Networks
 - `docker network ls` : check available networks
