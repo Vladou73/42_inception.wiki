@@ -16,7 +16,7 @@ Lors de l'exécution de cette commande, Docker Compose commence par vérifier si
 - `docker-compose logs -f --tail 5` : voir l'ensemble des logs sur les différents conteneurs de façon continue, tout en limitant l'affichage aux 5 premières lignes.
 - `docker-compose stop` : Pour arrêter une stack Docker Compose. Cependant, celle-ci ne supprimera pas les différentes ressources créées par votre stack.
 - `docker-compose down` qui détruira l'ensemble des ressources créées.
-
+- `docker compose convert` : check env variables replaced with real values
 
 Nous appelons stack un ensemble de conteneurs Docker lancés via un seul et unique fichier Docker Compose.
 
