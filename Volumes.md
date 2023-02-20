@@ -12,11 +12,9 @@ A given volume can be mounted into multiple containers simultaneously. When no r
 your volumes will be available in the `/home/login/data` folder of the host machine using Docker.
 ==> on doit choisir un bind mount et pas un volume pour pouvoir stocker dans un dossier de la machine virtuelle ?
 
-### Définir les volumes
-Exemples : `-v C:\www\mysql:/var/lib/mysql` (car dans un conteneur mysql ou mariadb, les données des bases sont par défaut dans /var/lib/mysql) ou `-v /var/www/wordpress/public:/var/www/html` (car dans un conteneur apache, les fichiers sont cherchés par défaut dans /var/www/html)
+### Bind mounts
 
-On place **le chemin local à gauche du séparateur : et le chemin dans le conteneur à droite** `local:conteneur`
-
+If you use `--mount` to bind-mount a file or directory that does not yet exist on the Docker host, Docker does not automatically create it for you, but generates an error.
 
 ### Documentation
 
