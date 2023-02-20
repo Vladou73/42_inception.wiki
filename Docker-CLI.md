@@ -42,8 +42,8 @@ Ainsi, en vous rendant sur l'adresse  http://127.0.0.1:8080 on accès à l'appli
 
 ### Inspection
 
-    - Statistiques : `docker stats`
-    - Logs : `docker logs <nomducontainer>`
-    - Ports ouverts : `docker port <nomducontainer>`
-    - Processus : `docker top <nomducontainer>`
-    - Différences appliquées : `docker diff <nomducontainer>`
+- Statistiques : `docker stats`
+- Logs : `docker logs <nomducontainer>`
+- Ports ouverts : `docker port <nomducontainer>`
+- Processus : `docker top <nomducontainer>`
+- Différences appliquées : `docker diff <nomducontainer>`
